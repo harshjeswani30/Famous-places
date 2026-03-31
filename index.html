@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Incredible India — Experience the Soul of Bharat</title>
+  <meta name="description" content="Discover the magic of India. From the pristine beaches of Goa to the majestic Taj Mahal, explore heritage, nature, and spirituality."/>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css"/>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Motion -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/framer-motion/10.16.4/framer-motion.umd.min.js"></script>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">
+      <span class="logo-icon"><i data-lucide="flower-2"></i></span>
+      <span class="logo-text">Incredible <em>India</em></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experiences">Experiences</a></li>
+      <li><a href="#about" class="nav-cta">Plan Trip</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-close" id="mobile-close">✕</button>
+    <a href="#destinations">Destinations</a>
+    <a href="#about">About</a>
+    <a href="#experiences">Experiences</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="particles-canvas"></canvas>
+    <div class="hero-bg"></div>
+    <div class="hero-bg-image hero-bg-active data-parallax" data-speed="0.1" style="background-image: url('img/taj-mahal/tiago-rosado-mwV6PsB-7Bk-unsplash.jpg');"></div>
+    <div class="hero-bg-image hero-bg-next data-parallax" data-speed="0.1"></div>
+    
+    <div class="hero-grid container">
+      <div class="hero-left">
+        <h1 class="hero-title">Experience the<br/><span class="highlight">Unseen Wonders</span></h1>
+        
+        <div class="hero-search-box">
+          <span class="search-prompt">I want to visit</span>
+          <div class="typewriter-container">
+            <span class="typewriter-text"></span><span class="typewriter-cursor">|</span>
+          </div>
+        </div>
+
+        <p class="hero-subtitle">
+          Uncover a landscape of timeless heritage and vibrant culture.
+        </p>
+        
+        <div class="hero-buttons">
+          <a href="#destinations" class="btn-primary"><i data-lucide="map"></i> Explore Now</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-visual-stack">
+          <div id="hero-card-1" class="visual-card card-1">
+            <img class="card-img active" src="img/hampi/adarsh-valamary-QvX4oiZqGPE-unsplash.jpg" alt="Visual 1"/>
+            <img class="card-img next" src="" alt="Visual 1 Next"/>
+            <div class="card-glass"><span>Hampi</span></div>
+          </div>
+          <div id="hero-card-2" class="visual-card card-2">
+            <img class="card-img active" src="img/leh ladakh/anmol-arora-3_tD7q0wVh0-unsplash.jpg" alt="Visual 2"/>
+            <img class="card-img next" src="" alt="Visual 2 Next"/>
+            <div class="card-glass"><span>Ladakh</span></div>
+          </div>
+          <div id="hero-card-3" class="visual-card card-3">
+            <img class="card-img active" src="img/andaman island/tatonomusic-1X3YSIuqYeM-unsplash.jpg" alt="Visual 3"/>
+            <img class="card-img next" src="" alt="Visual 3 Next"/>
+            <div class="card-glass"><span>Andaman</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-stats-bar container">
+      <div class="hero-stat">
+        <div class="stat-icon"><i data-lucide="users"></i></div>
+        <div class="stat-content">
+          <span class="stat-num" data-count="1.4" data-suffix="B+">0</span>
+          <span class="stat-label">Population</span>
+        </div>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="hero-stat">
+        <div class="stat-icon"><i data-lucide="map"></i></div>
+        <div class="stat-content">
+          <span class="stat-num" data-count="3.2" data-suffix="M+">0</span>
+          <span class="stat-label">Square KM</span>
+        </div>
+      </div>
+      <div class="stat-sep"></div>
+      <div class="hero-stat">
+        <div class="stat-icon"><i data-lucide="history"></i></div>
+        <div class="stat-content">
+          <span class="stat-num" data-count="5000" data-suffix="+">0</span>
+          <span class="stat-label">Years of History</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+
+
+  <!-- DESTINATIONS -->
+  <section id="destinations" class="section parallax-section">
+    <div class="stars-parallax stars-l1"></div>
+    <div class="stars-parallax stars-l2"></div>
+    <div class="stars-parallax stars-l3"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Curated for you</span>
+        <h2 class="section-title">Iconic <span class="accent">Destinations</span></h2>
+        <p class="section-desc">From snow-capped peaks to tropical shores, India offers a lifetime of discovery.</p>
+
+        <div class="search-wrapper" style="margin: 3rem auto 2.5rem; max-width: 600px;">
+          <span class="search-icon"><i data-lucide="search"></i></span>
+          <input type="text" id="search-input" class="search-input" placeholder="Search destinations..."/>
+        </div>
+        <div class="filter-tabs" style="margin-bottom: 2rem;">
+          <button class="filter-tab active" data-filter="all">All Places</button>
+          <button class="filter-tab" data-filter="heritage">Heritage</button>
+          <button class="filter-tab" data-filter="nature">Nature</button>
+          <button class="filter-tab" data-filter="spiritual">Spiritual</button>
+          <button class="filter-tab" data-filter="adventure">Adventure</button>
+        </div>
+      </div>
+
+      <div class="places-grid">
+        <!-- TAJ MAHAL -->
+        <a href="places/taj-mahal.html" class="place-card reveal" data-title="taj mahal agra" data-cat="heritage">
+          <div class="card-image"><img src="img/taj-mahal/tiago-rosado-mwV6PsB-7Bk-unsplash.jpg" alt="Taj Mahal"/><div class="card-overlay"></div><span class="card-category">Heritage</span><span class="card-rating"><i data-lucide="star"></i> 4.9</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Agra, UP</div><h3 class="card-title">Taj Mahal</h3><p class="card-desc">The ultimate monument of love and Mughal architectural perfection.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 1 Day</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- JAIPUR -->
+        <a href="places/jaipur.html" class="place-card reveal reveal-d1" data-title="jaipur pink city" data-cat="heritage">
+          <div class="card-image"><img src="img/jaiput pink city/jaiput 1.jpg" alt="Jaipur"/><div class="card-overlay"></div><span class="card-category">Heritage</span><span class="card-rating"><i data-lucide="star"></i> 4.8</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Rajasthan</div><h3 class="card-title">Jaipur — Pink City</h3><p class="card-desc">Royal palaces, majestic forts, and vibrant desert culture.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 3 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- KERALA -->
+        <a href="places/kerala.html" class="place-card reveal reveal-d2" data-title="kerala backwaters" data-cat="nature">
+          <div class="card-image"><img src="img/kerala backwaters/swastik-arora-6R_k1QF1LCw-unsplash.jpg" alt="Kerala"/><div class="card-overlay"></div><span class="card-category">Nature</span><span class="card-rating"><i data-lucide="star"></i> 4.9</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Kerala</div><h3 class="card-title">Kerala Backwaters</h3><p class="card-desc">Serene boat rides through "God's Own Country" lush palms.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 5 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- VARANASI -->
+        <a href="places/varanasi.html" class="place-card reveal" data-title="varanasi ganges" data-cat="spiritual">
+          <div class="card-image"><img src="img/varanasi/amit-gaur-nuCkCU1-IBE-unsplash.jpg" alt="Varanasi"/><div class="card-overlay"></div><span class="card-category">Spiritual</span><span class="card-rating"><i data-lucide="star"></i> 4.7</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Uttar Pradesh</div><h3 class="card-title">Varanasi</h3><p class="card-desc">The oldest living city in the world on the banks of the Ganges.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 2 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- LADAKH -->
+        <a href="places/ladakh.html" class="place-card reveal reveal-d1" data-title="ladakh mountains" data-cat="adventure">
+          <div class="card-image"><img src="img/leh ladakh/anmol-arora-3_tD7q0wVh0-unsplash.jpg" alt="Ladakh"/><div class="card-overlay"></div><span class="card-category">Adventure</span><span class="card-rating"><i data-lucide="star"></i> 4.9</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Ladakh</div><h3 class="card-title">Leh Ladakh</h3><p class="card-desc">High-altitude desert landscapes and ancient monasteries.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 7 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- HAMPI -->
+        <a href="places/hampi.html" class="place-card reveal reveal-d2" data-title="hampi ruins vijayanagara" data-cat="heritage">
+          <div class="card-image"><img src="img/hampi/adarsh-valamary-QvX4oiZqGPE-unsplash.jpg" alt="Hampi"/><div class="card-overlay"></div><span class="card-category">Heritage</span><span class="card-rating"><i data-lucide="star"></i> 4.8</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Karnataka</div><h3 class="card-title">Hampi</h3><p class="card-desc">The bouldered landscape of the ancient Vijayanagara Empire.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 3 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- GOA -->
+        <a href="places/goa.html" class="place-card reveal" data-title="goa beaches nightlife" data-cat="nature">
+          <div class="card-image"><img src="img/goa beach/alexey-turenkov-bWJiSZjIgTM-unsplash.jpg" alt="Goa"/><div class="card-overlay"></div><span class="card-category">Nature</span><span class="card-rating"><i data-lucide="star"></i> 4.6</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Goa, India</div><h3 class="card-title">Goa Beach</h3><p class="card-desc">The sunshine state — where Portuguese heritage meets golden tropical shores.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 5 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- VALLEY OF FLOWERS -->
+        <a href="places/valley-of-flowers.html" class="place-card reveal reveal-d1" data-title="valley of flowers himalayas" data-cat="nature">
+          <div class="card-image"><img src="img/valley of flowers/jayesh-joshi-bxcq0W1Pywk-unsplash.jpg" alt="Valley of Flowers"/><div class="card-overlay"></div><span class="card-category">Nature</span><span class="card-rating"><i data-lucide="star"></i> 4.9</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Uttarakhand</div><h3 class="card-title">Valley of Flowers</h3><p class="card-desc">Nature's Floral Tapestry — a hidden Himalayan paradise of wild blooms.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 4 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- KUTCH -->
+        <a href="places/kutch.html" class="place-card reveal reveal-d2" data-title="rann of kutch desert" data-cat="nature">
+          <div class="card-image"><img src="img/rann of kutch/rann-utsav-the-tent-city-Iy4XTLlru8A-unsplash.jpg" alt="Kutch"/><div class="card-overlay"></div><span class="card-category">Nature</span><span class="card-rating"><i data-lucide="star"></i> 4.8</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Gujarat</div><h3 class="card-title">Rann of Kutch</h3><p class="card-desc">The White Desert — a breathtaking expanse of salt desert under the moonlight.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 3 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- MYSORE -->
+        <a href="places/mysore.html" class="place-card reveal" data-title="mysore palace heritage karnataka" data-cat="heritage">
+          <div class="card-image"><img src="img/mysore palace/souravi-sinha-mNBaNarFono-unsplash.jpg" alt="Mysore"/><div class="card-overlay"></div><span class="card-category">Heritage</span><span class="card-rating"><i data-lucide="star"></i> 4.8</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Karnataka</div><h3 class="card-title">Mysore Palace</h3><p class="card-desc">The City of Palaces — a royal celebration of Karnataka's grand heritage.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 2 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- ANDAMAN -->
+        <a href="places/andaman.html" class="place-card reveal reveal-d1" data-title="andaman islands beaches" data-cat="nature">
+          <div class="card-image"><img src="img/andaman island/lionel-mermoz-oz3btzMeqOI-unsplash.jpg" alt="Andaman"/><div class="card-overlay"></div><span class="card-category">Nature</span><span class="card-rating"><i data-lucide="star"></i> 4.9</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Bay of Bengal</div><h3 class="card-title">Andaman Islands</h3><p class="card-desc">Pristine white sands and emerald waters in the heart of the ocean.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 6 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- RISHIKESH -->
+        <a href="places/rishikesh.html" class="place-card reveal reveal-d2" data-title="rishikesh yoga ganges adventure" data-cat="spiritual">
+          <div class="card-image"><img src="img/rishikesh/palak-pitroda-05DurkzaUsg-unsplash.jpg" alt="Rishikesh"/><div class="card-overlay"></div><span class="card-category">Spiritual</span><span class="card-rating"><i data-lucide="star"></i> 4.7</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> Uttarakhand</div><h3 class="card-title">Rishikesh</h3><p class="card-desc">The Yoga Capital — finding peace at the foothills of the mighty Himalayas.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 4 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+
+        <!-- SUNDARBANS -->
+        <a href="places/sundarbans.html" class="place-card reveal" data-title="sundarbans mangroves tiger wildlife" data-cat="nature">
+          <div class="card-image"><img src="img/sundarban/ashique-anan-abir-saEnr4oJ950-unsplash.jpg" alt="Sundarbans"/><div class="card-overlay"></div><span class="card-category">Nature</span><span class="card-rating"><i data-lucide="star"></i> 4.5</span></div>
+          <div class="card-body"><div class="card-location"><i data-lucide="map-pin"></i> West Bengal</div><h3 class="card-title">Sundarbans</h3><p class="card-desc">The land of the Bengal Tiger — the largest mangrove forest in the forest.</p><div class="card-footer"><div class="card-meta"><span><i data-lucide="clock"></i> 3 Days</span></div><span class="card-link">Explore →</span></div></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / FEATURES -->
+  <section id="about" class="section parallax-section">
+    <div class="stars-parallax stars-l1"></div>
+    <div class="stars-parallax stars-l2"></div>
+    <div class="stars-parallax stars-l3"></div>
+    <div class="container">
+      <div class="highlights-grid">
+        <div class="highlights-content reveal">
+          <span class="section-tag">Why Visit India?</span>
+          <h2>A Land of <span class="accent">Incredible</span> Diversity</h2>
+          <p>India is a tapestry of history, art, and spirituality. Every corner tells a story, every meal is a celebration, and every smile is a welcome.</p>
+          <ul class="highlights-list">
+            <li>World-renowned architecture and UNESCO sites</li>
+            <li>Diverse ecosystems from deserts to rainforests</li>
+            <li>The birthplace of Yoga and ancient wisdom</li>
+            <li>A culinary paradise with infinite variety</li>
+          </ul>
+        </div>
+        <div class="highlights-image reveal reveal-d2">
+          <img src="img/varanasi/amit-gaur-nuCkCU1-IBE-unsplash.jpg" alt="Culture Of India"/>
+        </div>
+      </div>
+      
+      <div class="features-grid" style="margin-top:6rem">
+        <div class="feature-card reveal">
+          <div class="feature-icon"><i data-lucide="camera"></i></div>
+          <h3>Scenic Beauty</h3>
+          <p>Capture the colors of Rajasthan and the mists of the Himalayas.</p>
+        </div>
+        <div class="feature-card reveal reveal-d1">
+          <div class="feature-icon"><i data-lucide="heart"></i></div>
+          <h3>Warm Hospitality</h3>
+          <p>Experience "Atithi Devo Bhava"—the guest is god.</p>
+        </div>
+        <div class="feature-card reveal reveal-d2">
+          <div class="feature-icon"><i data-lucide="map"></i></div>
+          <h3>Tailored Tours</h3>
+          <p>We help you plan the perfect journey across the subcontinent.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCES -->
+  <section id="experiences" class="section parallax-section">
+    <div class="grid-parallax grid-l1"></div>
+    <div class="grid-parallax grid-l2"></div>
+    <div class="grid-parallax grid-l3"></div>
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Guest Experiences</span>
+        <h2 class="section-title">What Travelers <span class="accent">Say</span></h2>
+      </div>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"The Taj Mahal at sunrise was a life-changing experience. The planning was perfect and the guide was so knowledgeable."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SC</div>
+            <div class="author-info"><h4>Sarah Connor</h4><span>United Kingdom</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-d1">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Kerala's backwaters offered the peace I was looking for. Pure magic floating through the palm groves."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MJ</div>
+            <div class="author-info"><h4>Michael Jordan</h4><span>USA</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card reveal reveal-d2">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Varanasi is a sensory explosion. The Ganga Aarti at night is something I will never forget. Incredible India indeed!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">YK</div>
+            <div class="author-info"><h4>Yuki Kato</h4><span>Japan</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-icon"><i data-lucide="flower-2"></i></span>
+          <span class="logo-text">Incredible <em>India</em></span>
+        </a>
+        <p>Promoting the beauty, culture, and heritage of Bharat to the world. Journey with us through the land of diversity.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link"><i data-lucide="instagram"></i></a>
+          <a href="#" class="footer-social-link"><i data-lucide="facebook"></i></a>
+          <a href="#" class="footer-social-link"><i data-lucide="twitter"></i></a>
+          <a href="#" class="footer-social-link"><i data-lucide="youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Discover</h4>
+        <ul class="footer-links">
+          <li><a href="#destinations">Heritage</a></li>
+          <li><a href="#destinations">Nature Safaris</a></li>
+          <li><a href="#destinations">Spirituality</a></li>
+          <li><a href="#destinations">Adventure</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About India</a></li>
+          <li><a href="#experiences">Testimonials</a></li>
+          <li><a href="index.html">Travel Blog</a></li>
+          <li><a href="index.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Privacy Policy</a></li>
+          <li><a href="index.html">Terms of Service</a></li>
+          <li><a href="index.html">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
